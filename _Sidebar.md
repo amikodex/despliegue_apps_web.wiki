@@ -1,1 +1,7 @@
-[Tornar a Home](https://github.com/amikodex/despliegue_apps_web/wiki)
+[Home](https://github.com/amikodex/despliegue_apps_web/wiki)
+[Documents](https://github.com/amikodex/despliegue_apps_web/wiki/Documents)
+[RA1](https://github.com/amikodex/despliegue_apps_web/wiki/RA-1)
+[RA2](https://github.com/amikodex/despliegue_apps_web/wiki/RA-2)
+[RA3](https://github.com/amikodex/despliegue_apps_web/wiki/RA-3)
+[RA4](https://github.com/amikodex/despliegue_apps_web/wiki/RA-4)
+[RA5](https://github.com/amikodex/despliegue_apps_web/wiki/RA-5)
