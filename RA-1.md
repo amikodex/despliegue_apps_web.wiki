@@ -17,4 +17,12 @@ Afegir nom servidor, usuari, contrasenya... + acabar d'instalar la màquina virt
 3. Instal·lació de Docker 
 Per fer-ho més fàcil i no copiar manualment totes les línies necessàries per descàrregar Docker, he fet una connexió SSH amb el powershell del meu PC amb la máquina virtual i copiar/pegar les instruccions ràpidament.
 
-Per comprovar que Docker esta funcionant correctament s'utilitza la comanda _sudo systemctl status docker_
+Per comprovar que Docker esta funcionant correctament s'utilitza la comanda _"sudo systemctl status docker"_
+
+
+## Pràctica 4 - Instal·lar servidor web Nginx
+
+S'ha d'instalar el servidor web Nginx i ser capaç de pujar fitxers a la web
+
+### Passos realitzats
+
