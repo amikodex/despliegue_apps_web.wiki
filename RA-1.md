@@ -8,14 +8,14 @@ S'ha de realitzar la instal·lació d'un Ubuntu Server 26.04 amb Docker a dins.
 
 ### Passos realitzats
 
-1. Instal·lació de VMWARE + ISO d'Ubuntu Server 26.04 LTS 
+1. <u>Instal·lació de VMWARE + ISO d'Ubuntu Server 26.04 LTS</u>
 
 
-2. Configuració de la màquina virtual d'Ubuntu Server + instal·lació        
+2. <u>Configuració de la màquina virtual d'Ubuntu Server + instal·lació</u>        
 
 Afegir nom servidor, usuari, contrasenya... + acabar d'instalar la màquina virtual
 
-3. Instal·lació de Docker                  
+3. <u>Instal·lació de Docker</u>                  
 
 Per fer-ho més fàcil i no copiar manualment totes les línies necessàries per descàrregar Docker, he fet una connexió SSH amb el powershell del meu PC amb la máquina virtual i copiar/pegar les instruccions ràpidament.
 
