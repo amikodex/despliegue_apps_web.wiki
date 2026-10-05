@@ -28,3 +28,42 @@ S'ha d'instalar el servidor web Nginx i ser capaç de pujar fitxers a la web
 
 ### Passos realitzats
 
+1. <u>Creació de directoris i arxius</u>  
+
+Es prepara l'entorn per utilitzar nginx, al servidor crearem el directori _"mkdir -p /opt/nginx-server"_  
+
+Entrem al directori _"cd /opt/nginx-server"_ i crearem el directori _"mkdir -p html"_  
+
+Dins de la carpeta nginx-server, crearem el arxiu **docker-compose.yml** amb _"sudo nano docker-compose.yml"_ i que ens permetrà executar el contenidor nginx més tard.
+
+<img width="351" height="219" alt="image" src="https://github.com/user-attachments/assets/eb085d31-d694-477c-b071-c458956a5cf4" />  
+
+També, una vegada tinguem els directoris creats, donem permís al directori nou creat amb _"sudo chown -R nomUsuari:nomUsuari /ruta/al/directori/html"_  
+
+Per exemple, _"sudo chown -R amine:amine /opt/nginx-server/html"_  
+
+
+2. <u>Comandes amb Docker</u>
+
+Per a iniciar el contenidor, amb la comanda _"docker compose up -d"_ tindrem el servidor nginx actiu.   
+
+Podem verificar que s'ha creat correctament amb la comanda _"sudo docker image ls"_ per veure les imatges que tenim descarregades.   
+
+
+3. <u>Pujada d'arxius mitjançant FileZilla</u>  
+
+Una vegada ho tenim descarregat, ens interessa saber com podem accedir desde el ordinador local al servidor i com pujar/compartir arxius entre ells dos. 
+
+Per esbrinar quina ip té el nostre servidor, utilitzem la comanda _"ip a"_ i l'apuntem. Si volguéssim accedir desde el nostre ordinador, si fiquem la ip al navegador ens surtirà el 403 Forbidden del nginx (es bona senyal 🤣)  
+
+Amb el FileZilla descarregat, volem connectar-nos al servidor mitjançant la IP del servidor + usuari + contrasenya + port 22 (el port 22 és el que utilitza el servei SFTP)  
+
+A partir d'aqui es només seleccionar les carpetes del servidor on volem adjuntar arxius (en aquest cas /opt/nginx-server/html) i seleccionar els arxius de la nostra màquina per passar-li al servidor (en aquest cas, he creat un index.html amb Visual Studio Code bastant simple).  
+
+Per comprovar que funciona, obrim amb un navegador amb la IP del servidor, hauria de sortir una pàgina web diferent a la que hem vist abans si tot ha sortit bé (la que hem pujat amb el FileZilla)
+
+
+
+
+
+
