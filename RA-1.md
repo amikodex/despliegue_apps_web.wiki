@@ -62,6 +62,32 @@ A partir d'aqui es només seleccionar les carpetes del servidor on volem adjunta
 
 Per comprovar que funciona, obrim amb un navegador amb la IP del servidor, hauria de sortir una pàgina web diferent a la que hem vist abans si tot ha sortit bé (la que hem pujat amb el FileZilla)
 
+## Pràctica 5 - Instal·lar Portainer
+
+Portainer es una interfaç gràfica web on podem veure i gestionar els nostres contenidors del nostre Linux Server. El procès d'instal·lació ha sigut el següent:
+
+1. <u>Creació directoris + arxiu docker-compose.yml</u>
+
+Primer, crearem el directori portainer a dins de opt ==> mkdir /opt/portainer/
+
+Després ens ficarem a dins d'aquest directori i crearem l'arxiu docker-compose.yml
+
+2. <u>Instal·lació Portainer</u>
+
+Com hi ha un token de per mig llarguísim i fa bastanta mandra copiar i pegar manualment, fem una connexió ssh (nom_usuari@ip_servidor) desde el powershell.
+
+Quan tinguem el arxiu docker-compose.yml omplenat amb les dades necessàries, fem un docker compose up -d
+
+Després, per rebre el token necessàri per poder crear l'usuari admin de Portainer hem de executar la comanda docker logs portainer | grep setup_token
+
+3. <u>Configuració usuari</u>
+
+Una vegada el tenim copiat, entrem desde el navegador de la nostra màquina a https://ip-servidor:9000 
+
+Ens sortirà una pàgina web on ens diu que hem de crear un perfil d'usuari d'administrador on haurem de introduïr una contrasenya i confirmar-la, i després haurem de pegar el token que hem copiat prèviament
+
+Si ens ha sortit tot el procès correctament, haurem de veure la interfaç gràfica de Portainer amb els dos contenidors actuals que tenim fets (el nginx-server + el del portainer)
+
 
 
 
