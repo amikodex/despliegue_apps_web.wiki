@@ -88,6 +88,36 @@ Ens sortirà una pàgina web on ens diu que hem de crear un perfil d'usuari d'ad
 
 Si ens ha sortit tot el procès correctament, haurem de veure la interfaç gràfica de Portainer amb els dos contenidors actuals que tenim fets (el nginx-server + el del portainer)
 
+## Pràctica 6 - Instal·lació de MySQL + phpMyAdmin
+
+Crearem els directoris a dins del opt (mysql + phpmyadmin) 
+
+`` sudo mkdir mysql
+`` sudo mkdir phpmyadmin
+
+A dins de cada directori crearem els docker-compose.yml de cadascun, tenint en compte que s'han de gestionar les networks per tal de que estiguin connectats els contenidors de nginx amb mysql.
+
+Al docker compose del phpmyadmin s'ha de canviar el nom del PMA-HOST: (nom-contenidor-sql), bàsicament perque tenia un altre nom i quan l'he carregat hem donava error per aquesta diferència.
+
+He optat per utilitzar dues xarxes, una privada i una pública per tal de securitzar els contenidors (s'entén que hi ha la part pública que es la pàgina web que hi poden accedir pero no la xarxa privada com es la base de dades mysql)
+
+A la xarxa privada aniràn els contenidors ==> mysql + phpmyadmin
+A la xarxa pública aniràn els contenidors ==> nginx-server + phpmyadmin
+
+phpmyadmin fa de pont entre els dos contenidors per tal de que puguin parlar entre elles 
+
+Una vegada estiguin creades, fem un docker compose up -d
+
+`` sudo docker compose up -d
+
+Si tot ha sortit amb èxit, ens hauria de sortir al http://ip-servidor:8080/ el inici de sessió del phpmyadmin 
+
+
+
+
+
+
+
 
 
 
