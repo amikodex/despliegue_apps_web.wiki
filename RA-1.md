@@ -115,7 +115,7 @@ Una vegada estiguin creades, fem un docker compose up -d
 Si tot ha sortit amb èxit, ens hauria de sortir al http://ip-servidor:8080/ el inici de sessió del phpmyadmin 
 
 
-## Pràctica 7 - Instalar PHP
+## Pràctica 7 - Instal·lar PHP
 
 Aquesta última pràctica consisteix en instalar PHP, i amb tot aquest ecosistema de contenidors, ja tenim el portainer per a gestionar els contenidors, el nginx com a servidor web, el phpmyadmin com a pont entre les xarxes publiques i privades, i com a interfície gràfica per a gestionar bases de dades, el mysql com a motor per a la base de dades del phpmyadmin i el php-fpm on anirà tot el codi backend per a processar tota la lògica de la aplicació.
 
