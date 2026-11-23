@@ -110,9 +110,22 @@ phpmyadmin fa de pont entre els dos contenidors per tal de que puguin parlar ent
 
 Una vegada estiguin creades, fem un docker compose up -d
 
-``sudo docker compose up -d
+`sudo docker compose up -d`
 
 Si tot ha sortit amb èxit, ens hauria de sortir al http://ip-servidor:8080/ el inici de sessió del phpmyadmin 
+
+
+## Pràctica 7 - Instalar PHP
+
+Aquesta última pràctica consisteix en instalar PHP, i amb tot aquest ecosistema de contenidors, ja tenim el portainer per a gestionar els contenidors, el nginx com a servidor web, el phpmyadmin com a pont entre les xarxes publiques i privades, i com a interfície gràfica per a gestionar bases de dades, el mysql com a motor per a la base de dades del phpmyadmin i el php-fpm on anirà tot el codi backend per a processar tota la lògica de la aplicació.
+
+Crearem el directori php on s'emmagatzemarà tot el codi per fer funcional la aplicació de login. Una vegada creat el directori afegirem els arxius docker-compose.yml, Dockerfile i l'arxiu ocult .env (parar compte si t'equivoques en la configuració d'aquest arxiu, s'ha d'anar al Portainer i modificar el contenidor i amb les opcions que et surten modificar el .env).
+
+Seguidament, crearem la carpeta src on anirà el codi PHP de la aplicació, a dins de src hi haurà la carpeta includes amb el bootstrap.php. Aquesta sería la estructura de la carpeta php. Si hem introduït totes les dades correctament, haurem de anar al phpMyAdmin per afegir un usuari més que tindrà el nostre nom, copiem la contrasenya que té l'usuari per defecte i la afegim al nostre nou registre. Si fins aquí tot ha funcionat correctament, introduïm el nostre nom d'usuari més la contrasenya i ens surtirà el missatge de benvinguda
+
+
+<img width="505" height="301" alt="image" src="https://github.com/user-attachments/assets/c94917e3-c16a-4e6b-8cce-c8b0a028699b" />
+
 
 
 
