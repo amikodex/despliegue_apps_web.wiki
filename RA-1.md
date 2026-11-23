@@ -108,7 +108,7 @@ phpmyadmin fa de pont entre els dos contenidors per tal de que puguin parlar ent
 
 Una vegada estiguin creades, fem un docker compose up -d
 
-`` sudo docker compose up -d
+``sudo docker compose up -d
 
 Si tot ha sortit amb èxit, ens hauria de sortir al http://ip-servidor:8080/ el inici de sessió del phpmyadmin 
 
