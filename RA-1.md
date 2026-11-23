@@ -92,9 +92,10 @@ Si ens ha sortit tot el procès correctament, haurem de veure la interfaç gràf
 
 Crearem els directoris a dins del opt (mysql + phpmyadmin) 
 
-`` sudo mkdir mysql
+`sudo mkdir mysql` 
 
-`` sudo mkdir phpmyadmin
+
+`sudo mkdir phpmyadmin` 
 
 A dins de cada directori crearem els docker-compose.yml de cadascun, tenint en compte que s'han de gestionar les networks per tal de que estiguin connectats els contenidors de nginx amb mysql.
 
